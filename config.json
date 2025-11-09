@@ -1,0 +1,11 @@
+{
+    "DESIGN_NAME": "my_design",
+    "VERILOG_FILES": "src/my_design.v",
+    "CLOCK_PORT": "clk",
+    "CLOCK_NET": "clk",
+    "CLOCK_PERIOD": 10,
+    "PL_TARGET_DENSITY": 0.1,
+    "PDK": "sky130A",
+    "DIE_AREA": "0 0 500 500",
+    "FP_SIZING": "absolute"
+}
